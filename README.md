@@ -1,8 +1,28 @@
-# portfolio-template
-A basic html/css template for web concentration portfolio 1 students
+# Arnav Sinha Portfolio
 
-Download this template and use it to build a simple portfolio website. There are lots of comments in the code to explain what is doing what, plus I have made a google presentation that will walk you through some of the things you need to do. Those slides can be found here:
+Personal portfolio site built with Next.js and TypeScript for Vercel deployment.
 
-https://docs.google.com/presentation/d/1ybdws_K_1xUW_wzs9dlSobAagYgSCbpZaJKJ1cLyp6k/edit?usp=sharing
+## Run locally
 
-Using this template requires a basic understanding of HTML and CSS
+```bash
+npm install
+npm run dev
+```
+
+## Build for deployment
+
+```bash
+npm run build
+```
+
+## Update content
+
+- Replace the profile image with `public/profile.jpg` if you want the hero image to render from a real file.
+- Add project images as `public/neuro-fit.jpg`, `public/gtzan-music.jpg`, `public/honeytrap-firewall.jpg`, and `public/hardware-comparison.jpg`.
+- The app does not depend on a resume PDF, so you can delete `public/resume.pdf` safely.
+
+## Deploy to Vercel
+
+1. Push this folder to GitHub.
+2. Import the repository in Vercel.
+3. Use the default Next.js settings.
