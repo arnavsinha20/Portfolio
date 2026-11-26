@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope, Space_Grotesk } from "next/font/google";
+import { JetBrains_Mono, Manrope, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -14,11 +14,23 @@ const spaceGrotesk = Space_Grotesk({
   variable: "--font-heading"
 });
 
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-mono"
+});
+
 export const metadata: Metadata = {
-  title: "Arnav Sinha | Portfolio",
+  title: "Arnav Sinha | Software & AI/ML Engineer",
   description:
-    "Portfolio of Arnav Sinha, a Computer Science undergraduate focused on full-stack development, machine learning, and software engineering.",
-  metadataBase: new URL("https://arnavsinha20.vercel.app")
+    "Portfolio of Arnav Sinha — B.Tech CSE undergraduate at PES University (CGPA 8.32), former Generative AI Student Research Intern at NIT Patna, building full-stack, computer vision, and distributed AI systems.",
+  metadataBase: new URL("https://arnavsinha20.vercel.app"),
+  openGraph: {
+    title: "Arnav Sinha | Software & AI/ML Engineer",
+    description:
+      "B.Tech CSE undergraduate (CGPA 8.32), NIT Patna Generative AI Research Intern, full-stack & AI systems builder.",
+    type: "website"
+  }
 };
 
 export default function RootLayout({
@@ -27,8 +39,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${manrope.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" className="scroll-smooth">
+      <body
+        className={`${manrope.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+      >
         {children}
       </body>
     </html>
